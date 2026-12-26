@@ -65,3 +65,6 @@ A cited field guide (398 sources, about 50,800 words) to how a modern city works
 - What was the first subway in the United States? Boston's Tremont Street Subway, which opened on September 1, 1897, running from Park Street to Boylston. More than 100,000 people rode it on the first day, and it came in early and under its $5 million budget.
 - Are space savers legal in Boston? Boston allows space savers only during a declared snow emergency, and they must be removed within 48 hours after the emergency ends. They are banned at all times in the South End and Bay Village. They are a tolerated custom, not a legal claim to the spot.
 - Who gets power restored first after a storm? Eversource handles life-threatening calls and blocked roads with electrical hazards first, then critical facilities such as hospitals and water plants. Next come transmission lines, substations and main feeders, then repairs that restore the most customers at once, with single-customer fixes near the end.
+
+## Search data
+- Every passage with its heading, link and plain text: https://works.cold.fyi/finds.json

@@ -1,0 +1,57 @@
+{
+ "name": "How a City Works",
+ "titles": {},
+ "noticed": [
+  [
+   "The street is steaming",
+   "/gas-steam/"
+  ],
+  [
+   "I live on the 40th floor and the shower works",
+   "/tall-buildings/"
+  ],
+  [
+   "The light won't change",
+   "/traffic-lights/"
+  ],
+  [
+   "The streetlight turned purple",
+   "/streetlights/"
+  ],
+  [
+   "They dug up the same road again",
+   "/roads/"
+  ],
+  [
+   "Where does it go when I flush?",
+   "/sewers/"
+  ],
+  [
+   "The truck took my recycling. Then what?",
+   "/trash/"
+  ],
+  [
+   "Who do I call about this?",
+   "/311/"
+  ],
+  [
+   "Who's actually in charge?",
+   "/who-runs-it/"
+  ],
+  [
+   "The train is being held",
+   "/transit/"
+  ],
+  [
+   "The power went out on one side of the street",
+   "/power/"
+  ],
+  [
+   "Who paid for that bridge?",
+   "/money/"
+  ]
+ ],
+ "headings": {},
+ "also": {},
+ "nextdoor": {}
+}
