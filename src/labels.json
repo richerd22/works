@@ -1,0 +1,42 @@
+{
+ "Two call paths. A street fire alarm box sends its number over a copper telegraph loop to the alarm office, which alerts firehouses. A 2026 mobile 911 call goes from the phone, with device location, through the carrier and a selective router or ESInet to the public safety answering point, where a call-taker hands off to dispatch.": [
+  1.1,
+  652
+ ],
+ "Dependency map: power feeds water pumps, sewer pump stations, telecom switches and cell sites, every signal cabinet and transit traction power; telecom and data feed central signal control, train control and transit apps; water feeds hydrants and standpipes, and telecom feeds call routing and radio, for 911 and firefighting.": [
+  1.1,
+  732
+ ],
+ "Illustrative cross-section of a downtown street: telecom ducts and electric duct banks near the surface, then gas, water and in some downtowns district steam mains, a gravity sewer deeper, and a subway tunnel deepest.": [
+  1,
+  717
+ ],
+ "Power path: plant, step-up transformer, transmission at 115 kilovolts and up, substation, distribution feeder on poles or in duct banks, transformer on a pole or in a vault, building. Dense downtowns use an underground network of vaults on a shared low-voltage grid, with network protectors to stop backfeed.": [
+  1,
+  795
+ ],
+ "Combined sewer: on a dry day household sewage and street runoff share one pipe and all of it goes to the treatment plant. In a storm, flow tops a weir in the regulator and the excess, sewage included, overflows to the river: a combined sewer overflow.": [
+  1.1,
+  652
+ ],
+ "Boston snow emergency timeline: discounted garage parking starts two hours before the declaration; main-road parking is banned during the emergency; space savers are tolerated from the declaration until 48 hours after the emergency is lifted, never in the South End or Bay Village; the garage discount ends two hours after it is lifted.": [
+  1.2,
+  636
+ ],
+ "A tall building splits into vertical pressure zones of about 9 to 10 floors. Street pressure lifts water about 5 to 6 floors; booster pumps push it higher, often to a roof tank. Pressure-reducing valves keep each zone under 80 psi. A separate standpipe, fed by the Siamese connection on the sidewalk, serves firefighters.": [
+  1,
+  717
+ ],
+ "NEMA dual-ring diagram. Ring 1 runs phases 1, 2, then 3, 4; ring 2 runs phases 5, 6, then 7, 8. Phases 1, 2, 5 and 6 serve the main street, 3, 4, 7 and 8 the side street. Both rings must reach the barrier together before the side street gets green.": [
+  1.1,
+  652
+ ],
+ "Boston curbside paths: trash goes by Capitol Waste truck to Reworld or WIN Waste waste-to-energy plants, becoming heat, power and ash; recycling goes to Casella's sorting plant and is baled for mills; food scraps go to Save That Stuff or Garbage to Garden for compost.": [
+  1,
+  717
+ ],
+ "Greater Boston's water path: Quabbin Reservoir (412 billion gallons) and Wachusett Reservoir (65 billion gallons), through deep rock tunnels to the Carroll treatment plant in Marlborough, covered storage and city tunnels, the street main and the tap. Height provides pressure, about 0.433 psi per foot.": [
+  1.1,
+  652
+ ]
+}
